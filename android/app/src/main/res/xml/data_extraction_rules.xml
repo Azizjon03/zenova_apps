@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- O'chirilganda barcha data o'chirilsin -->
+        <exclude domain="sharedpref" path="."/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Qurilma o'zgarishida ham o'chirilsin -->
+        <exclude domain="sharedpref" path="."/>
+    </device-transfer>
+</data-extraction-rules>

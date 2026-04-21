@@ -1,0 +1,1 @@
+/Users/nurlankarimov/StudioProjects/flutterSdk/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt

@@ -1,0 +1,2 @@
+/Users/nurlankarimov/StudioProjects/legal_mobile/android/app/.cxx/Debug/565h2q5r/x86_64/CMakeFiles/edit_cache.dir
+/Users/nurlankarimov/StudioProjects/legal_mobile/android/app/.cxx/Debug/565h2q5r/x86_64/CMakeFiles/rebuild_cache.dir

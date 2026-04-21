@@ -1,0 +1,126 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'special_event.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+_SpecialEventModel _$SpecialEventModelFromJson(Map<String, dynamic> json) =>
+    _SpecialEventModel(
+      acceptedCount: (json['accepted_count'] as num?)?.toInt(),
+      rejectedCount: (json['rejected_count'] as num?)?.toInt(),
+      allCount: (json['all'] as num?)?.toInt(),
+      items: (json['result'] as List<dynamic>?)
+          ?.map((e) => DataModel.fromJson(e as Map<String, dynamic>))
+          .toList(),
+    );
+
+Map<String, dynamic> _$SpecialEventModelToJson(_SpecialEventModel instance) =>
+    <String, dynamic>{
+      'accepted_count': instance.acceptedCount,
+      'rejected_count': instance.rejectedCount,
+      'all': instance.allCount,
+      'result': instance.items,
+    };
+
+_DataModel _$DataModelFromJson(Map<String, dynamic> json) => _DataModel(
+  id: (json['id'] as num?)?.toInt(),
+  clientId: (json['client_id'] as num?)?.toInt(),
+  agentId: (json['agent_id'] as num?)?.toInt(),
+  contractId: (json['contract_id'] as num?)?.toInt(),
+  isAccepted: (json['is_accepted'] as num?)?.toInt(),
+  isPhoto: (json['is_photo'] as num?)?.toInt(),
+  isComment: (json['is_comment'] as num?)?.toInt(),
+  isDate: (json['is_date'] as num?)?.toInt(),
+  isLocation: (json['is_location'] as num?)?.toInt(),
+  regionId: json['region_id'] as String?,
+  districtId: json['district_id'] as String?,
+  createdAt: json['created_at'] as String?,
+  updatedAt: json['updated_at'] as String?,
+  companyId: (json['company_id'] as num?)?.toInt(),
+  contractNumber: json['contract_number'] as String?,
+  startDate: json['start_date'] as String?,
+  endDate: json['end_date'] as String?,
+  contractTerm: json['contract_term'] as String?,
+  monthlyDebt: json['monthly_debt'] as String?,
+  contractAmount: json['contract_amount'] as String?,
+  prePay: json['pre_pay'] as String?,
+  totalPaidAmount: json['total_paid_amount'] as String?,
+  paymentDate: (json['payment_date'] as num?)?.toInt(),
+  balanceAmount: json['balance_amount'] as String?,
+  currentBalanceAmount: json['current_balance_amount'] as String?,
+  overdueAmount: json['overdue_amount'] as String?,
+  partner: json['partner'] as String?,
+  partnerBranchId: (json['partner_branch_id'] as num?)?.toInt(),
+  partnerBranch: json['partner_branch'] as String?,
+  underwriter: json['underwriter'] as String?,
+  overdueStage: json['overdue_stage'] as String?,
+  overdueTime: (json['overdue_time'] as num?)?.toInt(),
+  lastPaymentTime: json['last_payment_time'] as String?,
+  isDebtor: (json['is_debtor'] as num?)?.toInt(),
+  isEnded: (json['is_ended'] as num?)?.toInt(),
+  contractStatus: json['contract_status'] as String?,
+  pinfl: json['pinfl'] as String?,
+  passportSeria: json['passport_seria'] as String?,
+  fullName: json['full_name'] as String?,
+  firstName: json['first_name'] as String?,
+  lastName: json['last_name'] as String?,
+  middleName: json['middle_name'] as String?,
+  sex: (json['sex'] as num?)?.toInt(),
+  birthDate: json['birth_date'] as String?,
+  workPlace: json['work_place'] as String?,
+  cityCode: (json['city_code'] as num?)?.toInt(),
+  address: json['address'] as String?,
+);
+
+Map<String, dynamic> _$DataModelToJson(_DataModel instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'client_id': instance.clientId,
+      'agent_id': instance.agentId,
+      'contract_id': instance.contractId,
+      'is_accepted': instance.isAccepted,
+      'is_photo': instance.isPhoto,
+      'is_comment': instance.isComment,
+      'is_date': instance.isDate,
+      'is_location': instance.isLocation,
+      'region_id': instance.regionId,
+      'district_id': instance.districtId,
+      'created_at': instance.createdAt,
+      'updated_at': instance.updatedAt,
+      'company_id': instance.companyId,
+      'contract_number': instance.contractNumber,
+      'start_date': instance.startDate,
+      'end_date': instance.endDate,
+      'contract_term': instance.contractTerm,
+      'monthly_debt': instance.monthlyDebt,
+      'contract_amount': instance.contractAmount,
+      'pre_pay': instance.prePay,
+      'total_paid_amount': instance.totalPaidAmount,
+      'payment_date': instance.paymentDate,
+      'balance_amount': instance.balanceAmount,
+      'current_balance_amount': instance.currentBalanceAmount,
+      'overdue_amount': instance.overdueAmount,
+      'partner': instance.partner,
+      'partner_branch_id': instance.partnerBranchId,
+      'partner_branch': instance.partnerBranch,
+      'underwriter': instance.underwriter,
+      'overdue_stage': instance.overdueStage,
+      'overdue_time': instance.overdueTime,
+      'last_payment_time': instance.lastPaymentTime,
+      'is_debtor': instance.isDebtor,
+      'is_ended': instance.isEnded,
+      'contract_status': instance.contractStatus,
+      'pinfl': instance.pinfl,
+      'passport_seria': instance.passportSeria,
+      'full_name': instance.fullName,
+      'first_name': instance.firstName,
+      'last_name': instance.lastName,
+      'middle_name': instance.middleName,
+      'sex': instance.sex,
+      'birth_date': instance.birthDate,
+      'work_place': instance.workPlace,
+      'city_code': instance.cityCode,
+      'address': instance.address,
+    };

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1064662370256",
+    "project_id": "legal-mobile-b3c95",
+    "storage_bucket": "legal-mobile-b3c95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064662370256:android:4f390e6e50022e2db05bd5",
+        "android_client_info": {
+          "package_name": "uz.collpro.legal_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfzps_PoPPWCdnxfLQb1T9tOeLeKpNTQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
